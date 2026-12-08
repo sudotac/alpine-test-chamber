@@ -1,7 +1,7 @@
 # Maintainer: sudotac <sudo@tofuyard.net>
 pkgname=libc-test
 pkgver=0_git20260826
-pkgrel=0
+pkgrel=1
 _pkgrev=7b95dfa5f5d5ca4d949221e0228ccc290bacc14e
 pkgdesc="libc test suite"
 url="https://repo.or.cz/libc-test.git"
