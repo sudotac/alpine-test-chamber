@@ -8,7 +8,7 @@ on:
   workflow_call:
 
 env:
-  ALPINE_BRANCH: v3.24
+  ALPINE_BRANCH: v3.25
 
 jobs:
   test:
